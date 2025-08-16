@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="QletteR - La plataforma que transforma tu experiencia conectando personas y servicios">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>QletteR | Conectando personas y servicios</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>QletteR</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Iniciar Sesión</a>
+                <a href="register.html" class="btn btn-primary">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Transforma tu experiencia digital</h2>
+                    <p class="lead">Conectamos personas y servicios de manera efectiva, segura y rápida.</p>
+                    <div class="cta-buttons">
+                        <a href="register.html" class="btn btn-primary btn-large">Crear Cuenta Gratis</a>
+                        <a href="#servicios" class="btn btn-outline btn-large">Conoce más</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-image.png" alt="Plataforma QletteR en acción" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="features">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Conexiones rápidas</h3>
+                        <p>Encuentra lo que necesitas en cuestión de segundos con nuestro sistema de búsqueda inteligente.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Seguridad garantizada</h3>
+                        <p>Todas las interacciones están protegidas con encriptación de última generación.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Resultados efectivos</h3>
+                        <p>Nuestro algoritmo aprende de tus preferencias para ofrecerte mejores coincidencias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">Lo que dicen nuestros usuarios</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial">
+                        <div class="quote">"QletteR ha cambiado completamente la forma en que encuentro servicios. ¡Increíble!"</div>
+                        <div class="author">- María G., Usuaria Premium</div>
+                    </div>
+                    <!-- Más testimonios irían aquí -->
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="section-title">Sobre QletteR</h2>
+                    <p>Fundada en 2025, QletteR nació con la misión de simplificar las conexiones entre personas y servicios. Nuestro equipo de expertos en tecnología y experiencia de usuario trabaja incansablemente para ofrecerte la mejor plataforma.</p>
+                    <a href="#" class="btn btn-outline">Conoce al equipo</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-team.jpg" alt="Equipo de QletteR" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h3>QletteR</h3>
+                    <p>Conectando personas y servicios desde 2025.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Suscríbete</h4>
+                    <form>
+                        <input type="email" placeholder="Tu correo electrónico">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 QletteR. Todos los derechos reservados.</p>
+                <div class="legal-links">
+                    <a href="#">Términos de servicio</a>
+                    <a href="#">Política de privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
